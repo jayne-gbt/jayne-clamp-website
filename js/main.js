@@ -3652,9 +3652,8 @@ function initializeAlbumNavigation() {
     if (!prevBtn || !nextBtn) return;
     
     const currentPath = window.location.pathname;
-    const collectionType = currentPath.includes('/music/') ? 'music' : 
-                          currentPath.includes('/events/') ? 'events' : null;
-    
+    const collectionType = Object.keys(ALBUM_DATA).find(coll => currentPath.includes(`/${coll}/`)) || null;
+
     if (!collectionType) return;
     
     const navigation = getAlbumNavigation(currentPath, collectionType);
