@@ -675,6 +675,14 @@ const ALBUM_DATA = {
         // Add your music albums here - example format:
         // { title: 'Concert Name', photoCount: 24, flickrUrl: 'https://www.flickr.com/photos/jayneclamp/albums/ALBUM_ID' }
         {
+            title: '2026-12-08 Karly Hartzman @ 40 Watt | Athens, GA',
+            photoCount: 21,
+            coverUrl: 'https://live.staticflickr.com/65535/55706574039_0ce618aaaa_z.jpg',
+            flickrUrl: 'https://www.flickr.com/photos/jayneclamp/albums/72177720337214221/',
+            albumPage: '../music/2026-12-08-karly-hartzman-40-watt-athens-ga.html',
+            filterNames: ['Karly Hartzman', '40 Watt'],
+        },
+        {
             title: '2026-11-23 Kevn Kinney & Peter Buck @ Rialto Room | Athens, GA',
             photoCount: 15,
             coverUrl: 'https://live.staticflickr.com/65535/55672520254_2521b317b4_z.jpg',
