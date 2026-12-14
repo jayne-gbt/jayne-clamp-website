@@ -683,6 +683,14 @@ const ALBUM_DATA = {
             filterNames: ['Karly Hartzman', '40 Watt'],
         },
         {
+            title: '2026-12-04 Love Tractor @ 40 Watt | Athens, GA',
+            photoCount: 15,
+            coverUrl: 'https://live.staticflickr.com/65535/55707632670_2ded6487a8_z.jpg',
+            flickrUrl: 'https://www.flickr.com/photos/jayneclamp/albums/72177720337393947/',
+            albumPage: '../music/2026-12-04-love-tractor-40-watt-athens-ga.html',
+            filterNames: ['Love Tractor', '40 Watt'],
+        },
+        {
             title: '2026-11-23 Kevn Kinney & Peter Buck @ Rialto Room | Athens, GA',
             photoCount: 15,
             coverUrl: 'https://live.staticflickr.com/65535/55672520254_2521b317b4_z.jpg',
